@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://gangnam-night-zone.xyz/sitemap.xml
 Sitemap: https://gangnam-night-zone.xyz/sitemap-index.xml
